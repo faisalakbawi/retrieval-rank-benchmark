@@ -1,0 +1,188 @@
+{
+  "qrels": {
+    "q01": {
+      "good": 3,
+      "partial": 1,
+      "noise": 0
+    },
+    "q02": {
+      "good": 3,
+      "partial": 1,
+      "noise": 0
+    },
+    "q03": {
+      "good": 3,
+      "partial": 1,
+      "noise": 0
+    },
+    "q04": {
+      "good": 3,
+      "partial": 1,
+      "noise": 0
+    },
+    "q05": {
+      "good": 3,
+      "partial": 1,
+      "noise": 0
+    },
+    "q06": {
+      "good": 3,
+      "partial": 1,
+      "noise": 0
+    },
+    "q07": {
+      "good": 3,
+      "partial": 1,
+      "noise": 0
+    },
+    "q08": {
+      "good": 3,
+      "partial": 1,
+      "noise": 0
+    },
+    "q09": {
+      "good": 3,
+      "partial": 1,
+      "noise": 0
+    },
+    "q10": {
+      "good": 3,
+      "partial": 1,
+      "noise": 0
+    },
+    "q11": {
+      "good": 3,
+      "partial": 1,
+      "noise": 0
+    },
+    "q12": {
+      "good": 3,
+      "partial": 1,
+      "noise": 0
+    }
+  },
+  "baseline": {
+    "q01": [
+      "partial",
+      "noise",
+      "good"
+    ],
+    "q02": [
+      "partial",
+      "noise",
+      "good"
+    ],
+    "q03": [
+      "partial",
+      "noise",
+      "good"
+    ],
+    "q04": [
+      "partial",
+      "noise",
+      "good"
+    ],
+    "q05": [
+      "partial",
+      "noise",
+      "good"
+    ],
+    "q06": [
+      "good",
+      "partial",
+      "noise"
+    ],
+    "q07": [
+      "good",
+      "partial",
+      "noise"
+    ],
+    "q08": [
+      "good",
+      "partial",
+      "noise"
+    ],
+    "q09": [
+      "good",
+      "partial",
+      "noise"
+    ],
+    "q10": [
+      "good",
+      "partial",
+      "noise"
+    ],
+    "q11": [
+      "good",
+      "partial",
+      "noise"
+    ],
+    "q12": [
+      "good",
+      "partial",
+      "noise"
+    ]
+  },
+  "candidate": {
+    "q01": [
+      "good",
+      "partial",
+      "noise"
+    ],
+    "q02": [
+      "good",
+      "partial",
+      "noise"
+    ],
+    "q03": [
+      "good",
+      "partial",
+      "noise"
+    ],
+    "q04": [
+      "good",
+      "partial",
+      "noise"
+    ],
+    "q05": [
+      "good",
+      "partial",
+      "noise"
+    ],
+    "q06": [
+      "noise",
+      "partial",
+      "good"
+    ],
+    "q07": [
+      "noise",
+      "partial",
+      "good"
+    ],
+    "q08": [
+      "noise",
+      "partial",
+      "good"
+    ],
+    "q09": [
+      "good",
+      "partial",
+      "noise"
+    ],
+    "q10": [
+      "good",
+      "partial",
+      "noise"
+    ],
+    "q11": [
+      "good",
+      "partial",
+      "noise"
+    ],
+    "q12": [
+      "good",
+      "partial",
+      "noise"
+    ]
+  }
+}
