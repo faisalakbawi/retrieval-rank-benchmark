@@ -1,0 +1,46 @@
+{
+  "queries": 12,
+  "k": 2,
+  "samples": 2000,
+  "seed": 42,
+  "metrics": {
+    "recall": {
+      "baseline": 0.7916666666666666,
+      "candidate": 0.875,
+      "delta": 0.08333333333333333,
+      "paired_95_percentile_interval": [
+        -0.125,
+        0.2916666666666667
+      ],
+      "improved": 5,
+      "regressed": 3
+    },
+    "mrr": {
+      "baseline": 1.0,
+      "candidate": 0.875,
+      "delta": -0.125,
+      "paired_95_percentile_interval": [
+        -0.25,
+        0.0
+      ],
+      "improved": 0,
+      "regressed": 3
+    },
+    "ndcg": {
+      "baseline": 0.6379356793281522,
+      "candidate": 0.7706701468217607,
+      "delta": 0.13273446749360848,
+      "paired_95_percentile_interval": [
+        -0.2414211139533699,
+        0.5068900489405869
+      ],
+      "improved": 5,
+      "regressed": 3
+    }
+  },
+  "ndcg_regressions": [
+    "q06",
+    "q07",
+    "q08"
+  ]
+}
